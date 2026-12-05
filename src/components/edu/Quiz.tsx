@@ -21,7 +21,6 @@ export function Quiz() {
 
   return (
     <div className="max-w-2xl space-y-5">
-      <p className="text-sm text-muted-foreground">12 perguntas sorteadas de um banco com {BANK.length} questões.</p>
       <div className="flex items-center justify-between text-sm font-semibold">
         <span className="rounded-full bg-set-b px-3 py-1 border-2 border-foreground">{q.tema}</span>
         <span>Pergunta {i + 1}/{QS.length} · ⭐ {pts}</span>
