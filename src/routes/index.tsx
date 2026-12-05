@@ -34,7 +34,6 @@ function Index() {
     <div className="min-h-screen bg-background bg-grid">
       <header className="font-arial border-b-4 border-accent bg-primary text-primary-foreground">
         <div className="mx-auto max-w-6xl px-6 py-12">
-          <p className="text-sm uppercase tracking-widest">Modelagem e Simulação Matemática · AV3</p>
           <h1 className="mt-2 text-6xl font-bold md:text-7xl">LógicaLab</h1>
           <p className="mt-4 max-w-2xl text-lg">
             Brinque com conjuntos, monte tabelas-verdade e teste seu raciocínio.
