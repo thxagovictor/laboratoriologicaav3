@@ -29,3 +29,4 @@ use the editor.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
 - Expressões lógicas e de conjuntos usam um único parser em src/lib/expr.ts (conjuntos = lógica por elemento), para manter as duas partes consistentes.
+- Quiz: sorteia 12 perguntas aleatórias de um banco de questões a cada partida.
