@@ -56,7 +56,7 @@ function Index() {
         {tab === "tab" && (<Section t="Conectivos e Tabelas-verdade" d="Gere a tabela de qualquer proposição, verifique equivalências e treine os conectivos."><div className="space-y-12"><Expressoes /><div><h3 className="mb-4 font-display text-3xl">Desafio dos conectivos</h3><TabelaVerdade /></div></div></Section>)}
         {tab === "quiz" && (<Section t="Quiz Relâmpago" d="Frases, proposições, quantificadores, conectivos e conjuntos. Quantas você acerta?"><Quiz /></Section>)}
       </main>
-      <footer className="border-t-2 border-foreground py-6 text-center text-sm">LógicaLab · Projeto educativo de lógica matemática e teoria dos conjuntos</footer>
+      <footer className="border-t-2 border-foreground py-6 text-center text-sm">LógicaLab</footer>
     </div>
   );
 }
